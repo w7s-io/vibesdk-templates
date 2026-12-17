@@ -37,7 +37,7 @@ export function Example() {
 
 ## Backend (optional)
 - If you add backend routes, do it in `worker/userRoutes.ts`. Follow the existing `worker/index.ts` pattern carefully to avoid breakage.
-- The included GitHub Actions workflow runs `npm run build` before `w7s-io/w7s-cloud@v1`, producing `dist/` for static assets and `worker/index.js` for the bundled backend.
+- The included GitHub Actions workflow runs `npm run build` before `w7s-io/w7s-deploy@v1`, producing `dist/` for static assets and `worker/index.js` for the bundled backend.
 
 ---
 
